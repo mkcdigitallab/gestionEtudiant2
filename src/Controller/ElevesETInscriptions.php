@@ -63,4 +63,7 @@ class ElevesETInscriptions
         require_once dirname(__DIR__)
             . '/vews/ElevesEtInscriptions/index.html.php';
     }
+    public function getInscription(){
+        require_once dirname(__DIR__).'/vews/Inscriptios/Index.php';
+    }
 }

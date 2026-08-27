@@ -857,20 +857,20 @@ tbody tr:hover{
                 dans l'établissement.
             </p>
         </div>
+<form action="/inscription" method="GET">
+    <button class="primary-button" type="submit">
 
-        <button class="primary-button" type="button">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2"
+             stroke-linecap="round">
+            <path d="M12 5v14"/>
+            <path d="M5 12h14"/>
+        </svg>
 
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"
-                 stroke="currentColor" stroke-width="2"
-                 stroke-linecap="round">
-                <path d="M12 5v14"/>
-                <path d="M5 12h14"/>
-            </svg>
+        Inscrire un élève
 
-            Inscrire un élève
-
-        </button>
-
+    </button>
+</form>
     </section>
 
 
