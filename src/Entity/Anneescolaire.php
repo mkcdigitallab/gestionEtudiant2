@@ -1,8 +1,5 @@
 <?php
-
-namespace App\Entity;
-
-
+namespace gestionEtudiant2\Entity;
 class Anneescolaire
 {
     private int $id;

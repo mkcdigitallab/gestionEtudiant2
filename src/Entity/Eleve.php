@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Entity;
+namespace gestionEtudiant2\Entity;
 
 
 
