@@ -1,5 +1,6 @@
 <?php
 namespace gestionEtudiant2\Entity;
+
 class Anneescolaire
 {
     private int $id;
@@ -46,9 +47,13 @@ class Anneescolaire
         return $this;
     }
 
-     public static function toEntity(\stdClass $obj): Annescolaire
+     public static function toEntity(\stdClass $obj): Anneescolaire
     {
-        return new Annescolaire(date: $obj->date);
+        return new Anneescolaire(
+            id: $obj->id,
+            nom: $obj->nom,
+            date: $obj->date
+            );
     }
 
 }
